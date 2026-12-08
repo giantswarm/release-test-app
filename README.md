@@ -22,3 +22,4 @@ Please refer to the chart's [README.md](https://github.com/giantswarm/hello-worl
 ## Learn more
 
 To learn more about Giant Swarm, visit https://www.giantswarm.io/.
+
